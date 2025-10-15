@@ -66,6 +66,17 @@ so not a factor
 so if n has a factor a that factor must
 be smaller than a 
 
+now in the worst case sqrt(n) recursive calls are needed, 
+and as m starts at 2 it would be sqrt(n)-2 where O is the worst 
+case of recursive calls O(sqrt(n))
+
+I would firstly assume that it does matter because checking r to be
+zero first could waste more time because you have to do an extra operation
+but the same could be said for n<=m*m as this is checked each time
+so I don't think it matter?
+
+
+
 Exercise 4
 q has to be computed regardless so using q
 as a comparison would be more sensible
@@ -80,5 +91,19 @@ n/m<m
 q<m
 so it is equivalent
 
+Exercise 5
+I would expect this version to be twice as efficient
+as we are not checking the even numbers that 
+aren't 2, e.g. not checking 4,6,8 etc which
+makes it twice as fast 
 
+when doing factor2 749368449953
+(0.62 secs, 353,261,920 bytes)
 
+when doing factor3 749368449953
+(0.33 secs, 176,667,576 bytes)
+
+exercise 7
+when doing factor4 749368449953
+i got 
+(0.24 secs, 138,578,520 bytes)
